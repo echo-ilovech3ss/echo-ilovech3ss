@@ -1,24 +1,27 @@
 ### Shreyas (`echo-ilovech3ss`)
 
-15, building Linux desktop systems, Android apps, and Rust and TypeScript tooling.
+Building with Rust, TypeScript, and Python.
+Focused on lightweight desktop and CLI tools, systems utilities, and targeted bug fixes.
+
+#### Selected Merged Contributions
+
+- **[horizon-rust/horizon#21790](https://github.com/horizon-rust/horizon/pull/21790)**: Added an optional macOS fix for reversed Shift+scroll hotbar cycling (`MC-266429`).
+- **[horizon-rust/horizon#21785](https://github.com/horizon-rust/horizon/pull/21785)**: Fixed launcher fallback to the unmodded base when no native mods remain enabled.
+- **[horizon-rust/horizon#21349](https://github.com/horizon-rust/horizon/pull/21349)**: Fixed mouse-bound Toggle Sprint and Toggle Sneak input handling.
+- **[horizon-rust/horizon#21787](https://github.com/horizon-rust/horizon/pull/21787)**: Made take-claim export publishing tests deterministic without spawning child processes.
+- **[horizon-rust/horizon#21783](https://github.com/horizon-rust/horizon/pull/21783)**: Gave each launcher mod row switch its own motion ID to fix shared animation glitches.
+- **[Clash-Projects/LastWave-Native#931](https://github.com/Clash-Projects/LastWave-Native/pull/931)**: Added auto-downloading for liked songs, reused the playback cache, and fixed lossless downloads.
+- **[Clash-Projects/LastWave-Native#870](https://github.com/Clash-Projects/LastWave-Native/pull/870)**: Added synced mini lyrics on the Now Playing screen.
+- **[Clash-Projects/LastWave-Native#868](https://github.com/Clash-Projects/LastWave-Native/pull/868)**: Fixed Home section title truncation and replaced Reset with Hide all.
+- **[hman38705/socialflow-ai-dashboard#1906](https://github.com/hman38705/socialflow-ai-dashboard/pull/1906)**: Fixed Redis `invalidateCache` to honor glob patterns and unlink keys per `SCAN` page.
+- **[tauri-apps/tauri-docs#4207](https://github.com/tauri-apps/tauri-docs/pull/4207)** & **[#4193](https://github.com/tauri-apps/tauri-docs/pull/4193)**: Updated Flatpak distribution docs to `org.flatpak.Builder` with GNOME 51 runtime and clarified updater signing environment variables.
 
 #### Projects
 
-- **[conjunction](https://github.com/echo-ilovech3ss/conjunction).** Multi-arch (`x86_64` and `aarch64`) Fedora Atomic (`bootc`) KDE Plasma 6 desktop OS with custom Rust daemons, C++/Qt6/QML apps, `.app` bundles, and `.cdmg` disk images.
-- **[zerolag-screen-recorder](https://github.com/echo-ilovech3ss/zerolag-screen-recorder).** Native-resolution Android screen recorder in Kotlin with low overhead and no watermark.
-- **[walldo](https://github.com/echo-ilovech3ss/walldo).** React Native app that turns a todo list into your phone wallpaper.
-- **[Fetchr](https://github.com/echo-ilovech3ss/Fetchr).** Rust utility project.
-- **[lite-wa](https://github.com/echo-ilovech3ss/lite-wa).** Lightweight self-hosted WhatsApp API.
+- **[cutcraft](https://github.com/echo-ilovech3ss/cutcraft)**: Pure-Rust agentic video editor and Adobe Premiere Pro timeline compiler for local LLMs and drop-in `SKILL.md` workflows.
+- **[conjunction](https://github.com/echo-ilovech3ss/conjunction)**: Multi-arch Fedora Atomic (`bootc`) KDE Plasma 6 desktop OS with custom Rust daemons and Qt6/QML apps.
+- **[zerolag-screen-recorder](https://github.com/echo-ilovech3ss/zerolag-screen-recorder)**: Low-overhead native-resolution Android screen recorder in Kotlin with no watermark.
 
-#### Open source contributions
+---
 
-- **[horizon-rust/horizon](https://github.com/horizon-rust/horizon).** 10+ merged commits in the Rust rewrite of Minecraft 26.3, including cross-platform `horizon-threads` fixes for `linux-musl` and `windows-arm64` (`048bcc0`), Windows save roundtrip path normalization (`8634b05`), mob absorption clamping (`22c6c66`), Sulfur cube vanilla parity (`d27a7cb`, `43f2497`), creative piston head drops (`0320e7d`), LAN hotbar selection (`0543cf0`), and passenger `/tp` rotation tests (`5303bf0`).
-- **[Clash-Projects/LastWave-Native](https://github.com/Clash-Projects/LastWave-Native).** 5 merged PRs including auto-downloading liked songs with playback cache reuse ([PR #931](https://github.com/Clash-Projects/LastWave-Native/pull/931)), synced mini lyrics on Now Playing ([PR #870](https://github.com/Clash-Projects/LastWave-Native/pull/870)), song sharing ([PR #896](https://github.com/Clash-Projects/LastWave-Native/pull/896)), Home section layout fixes ([PR #868](https://github.com/Clash-Projects/LastWave-Native/pull/868)), and mini-player swipe dismissal ([PR #867](https://github.com/Clash-Projects/LastWave-Native/pull/867)). Active PRs for Low-End Performance Mode ([PR #969](https://github.com/Clash-Projects/LastWave-Native/pull/969)) and LAN playback handoff ([PR #973](https://github.com/Clash-Projects/LastWave-Native/pull/973)).
-- **[Clash-Projects/LastWave-Desktop](https://github.com/Clash-Projects/LastWave-Desktop).** Active PRs for Linux Wayland and local folder fixes ([PR #241](https://github.com/Clash-Projects/LastWave-Desktop/pull/241)), Liquid Glass theme ([PR #242](https://github.com/Clash-Projects/LastWave-Desktop/pull/242)), LAN playback handoff with mDNS ([PR #243](https://github.com/Clash-Projects/LastWave-Desktop/pull/243)), and hybrid recommendations ([PR #244](https://github.com/Clash-Projects/LastWave-Desktop/pull/244)).
-- **[tauri-apps/tauri-docs](https://github.com/tauri-apps/tauri-docs).** Merged docs fixes for Flatpak GNOME runtime ([PR #4207](https://github.com/tauri-apps/tauri-docs/pull/4207)) and updater signing env vars ([PR #4193](https://github.com/tauri-apps/tauri-docs/pull/4193)).
-- **[hman38705/socialflow-ai-dashboard](https://github.com/hman38705/socialflow-ai-dashboard).** Merged Redis cache invalidation fix ([PR #1906](https://github.com/hman38705/socialflow-ai-dashboard/pull/1906)).
-- **[anomalyco/opencode](https://github.com/anomalyco/opencode).** Open PR fixing Gemini enum and const schema type inference ([PR #63955](https://github.com/anomalyco/opencode/pull/63955)).
-
-#### Stack
-
-Rust, Kotlin, TypeScript, C++/Qt6, Python, Tauri, Jetpack Compose, Linux and Wayland.
+Open to Rust/TS bug fixes and micro-tools. Reach out via GitHub or [echo-ilovech3ss](https://github.com/echo-ilovech3ss).
