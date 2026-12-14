@@ -16,11 +16,13 @@ Focused on lightweight desktop and CLI tools, systems utilities, and targeted bu
 - **[hman38705/socialflow-ai-dashboard#1906](https://github.com/hman38705/socialflow-ai-dashboard/pull/1906)**: Fixed Redis `invalidateCache` to honor glob patterns and unlink keys per `SCAN` page.
 - **[tauri-apps/tauri-docs#4207](https://github.com/tauri-apps/tauri-docs/pull/4207)** & **[#4193](https://github.com/tauri-apps/tauri-docs/pull/4193)**: Updated Flatpak distribution docs to `org.flatpak.Builder` with GNOME 51 runtime and clarified updater signing environment variables.
 
-#### Projects
+#### Projects & Repos Contributed To
 
-- **[cutcraft](https://github.com/echo-ilovech3ss/cutcraft)**: Pure-Rust agentic video editor and Adobe Premiere Pro timeline compiler for local LLMs and drop-in `SKILL.md` workflows.
 - **[conjunction](https://github.com/echo-ilovech3ss/conjunction)**: Multi-arch Fedora Atomic (`bootc`) KDE Plasma 6 desktop OS with custom Rust daemons and Qt6/QML apps.
-- **[zerolag-screen-recorder](https://github.com/echo-ilovech3ss/zerolag-screen-recorder)**: Low-overhead native-resolution Android screen recorder in Kotlin with no watermark.
+- **[horizon-rust/horizon](https://github.com/horizon-rust/horizon)**: Rust rewrite of Minecraft; contributed input, launcher, export test, and localization fixes across 7+ merged PRs.
+- **[Clash-Projects/LastWave-Native](https://github.com/Clash-Projects/LastWave-Native)**: Native music player; contributed offline liked-song caching, synced mini lyrics, sharing, and UI fixes across 5 merged PRs.
+- **[tauri-apps/tauri-docs](https://github.com/tauri-apps/tauri-docs)**: Official Tauri documentation; updated Flatpak packaging and updater signing guides.
+- **[hman38705/socialflow-ai-dashboard](https://github.com/hman38705/socialflow-ai-dashboard)**: Fixed Redis cache invalidation glob handling and `SCAN`-based unlinking.
 
 ---
 
